@@ -1,0 +1,18 @@
+[Desktop Entry]
+Categories=System;Settings;
+Comment[en_US]=Remove self-healing OpenRazer driver
+Comment=Remove self-healing OpenRazer driver
+Exec=bash -c 'git clone --depth 1 https://github.com/YOURNAME/openrazer-steamos /tmp/openrazer-steamos 2>/dev/null; bash /tmp/openrazer-steamos/scripts/uninstall.sh'
+GenericName[en_US]=
+GenericName=
+Icon=./icons/openrazer-steamos-uninstall.png
+MimeType=
+Name[en_US]=OpenRazer Self-Heal Uninstall
+Name=OpenRazer Self-Heal Uninstall
+Path=
+StartupNotify=true
+Terminal=true
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=
