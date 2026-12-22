@@ -1,0 +1,12 @@
+[Unit]
+Description=Restore OpenRazer after SteamOS update
+After=multi-user.target
+Wants=multi-user.target
+
+[Service]
+Type=oneshot
+ExecStart=/opt/openrazer-steamos/restore.sh
+RemainAfterExit=yes
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,18 @@
+[Desktop Entry]
+Categories=System;Settings;
+Comment[en_US]=Install self-healing OpenRazer driver for SteamOS
+Comment=Install self-healing OpenRazer driver for SteamOS
+Exec=bash -c 'git clone --depth 1 https://github.com/YOURNAME/openrazer-steamos /tmp/openrazer-steamos 2>/dev/null; bash /tmp/openrazer-steamos/scripts/install.sh'
+GenericName[en_US]=
+GenericName=
+Icon=/home/deck/Projects/openrazer-steamos/openrazer-steamos.png
+MimeType=
+Name[en_US]=OpenRazer Self-Heal Setup
+Name=OpenRazer Self-Heal Setup
+Path=
+StartupNotify=true
+Terminal=true
+TerminalOptions=
+Type=Application
+X-KDE-SubstituteUID=false
+X-KDE-Username=
